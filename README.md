@@ -28,3 +28,21 @@ Using Python, Pandas, and Matplotlib, the project performs data cleaning, aggreg
 - Aggregation Functions
 - Data Visualization
 - Data Interpretation
+
+# Analysis Questions
+This project explores the following questions:
+
+1. Which countries contributed the most survey responses?
+2. What are the most widely used programming languages?
+3. Which programming languages do developers want to work with in the future?
+4. Which technologies show the greatest developer interest?
+5. What are the most popular database technologies?
+6. How does professional experience relate to compensation?
+7. Which developer roles report the highest median compensation?
+8. How widely are AI tools being adopted by developers?
+
+# Key Findings
+- JavaScript and Python remain among the most widely used languages.
+- Several emerging technologies show strong future interest.
+- Compensation generally increases with professional experience.
+- AI tools are widely adopted across many developer roles.
