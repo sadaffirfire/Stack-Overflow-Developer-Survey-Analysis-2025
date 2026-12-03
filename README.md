@@ -41,6 +41,9 @@ This project explores the following questions:
 7. How does experience affect compensation?
 8. How does AI adoption vary across developer groups?
 
+<img width="1667" height="818" alt="image" src="https://github.com/user-attachments/assets/f5bc3333-fa99-4761-973e-35bd64561535" />
+
+
 # Key Findings
 - JavaScript and Python remain among the most widely used languages.
 - Several emerging technologies show strong future interest.
