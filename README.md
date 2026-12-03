@@ -5,6 +5,10 @@ Data analysis of the Stack Overflow Developer Survey using Python, Pandas and Ma
 This project analyses the Stack Overflow Developer Survey dataset to uncover trends in programming languages, databases, developer careers, compensation, and AI tool adoption.
 Using Python, Pandas, and Matplotlib, the project performs data cleaning, aggregation, visualization, and exploratory data analysis to answer real-world questions about the software development industry.
 
+# Dataset
+This project uses the publicly available Stack Overflow developer survey dataset. 
+Dataset: https://github.com/StackExchange/Survey/tree/main/packages/archive/2025
+
 # Objectives
 1. Identify the most widely used programming languages
 2. Compare technologies developers currently use and want to use
