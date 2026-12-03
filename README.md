@@ -41,11 +41,27 @@ This project explores the following questions:
 7. How does experience affect compensation?
 8. How does AI adoption vary across developer groups?
 
-<img width="1667" height="818" alt="image" src="https://github.com/user-attachments/assets/f5bc3333-fa99-4761-973e-35bd64561535" />
 
+<img width="1372" height="733" alt="Screenshot 2026-12-03 135439" src="https://github.com/user-attachments/assets/c0e368d4-936e-42b2-828d-637f398c5117" />
+# Key Findings:
+- JavaScript emerged as the most widely used programming language among survey respondents.
+- HTML/CSS, SQL, and Python were also among the most commonly used technologies.
+- Python maintained strong adoption, reflecting its importance in data science, machine learning, automation, and software development.
+- TypeScript ranked among the top languages, indicating continued growth in modern web development.
+- Traditional languages such as Java, C#, C++, and C remain widely used across the industry.
+
+
+<img width="915" height="692" alt="Screenshot 2026-12-03 135532" src="https://github.com/user-attachments/assets/57cb5b92-9150-4d19-9dfc-87ecd312b74a" />
 
 # Key Findings
-- JavaScript and Python remain among the most widely used languages.
-- Several emerging technologies show strong future interest.
-- Compensation generally increases with professional experience.
-- AI tools are widely adopted across many developer roles.
+- AI tool adoption exceeded 75% across all major developer roles.
+- AI/ML engineers and developers working on AI applications reported the highest levels of AI tool usage.
+- High adoption rates among front-end, back-end, full-stack, and mobile developers suggest that AI tools have become part of mainstream software development     workflows.
+- Technical leadership roles, including engineering managers and architects, also reported substantial AI adoption.
+- The results indicate that AI-assisted development is no longer limited to specialized AI professionals and is being embraced across the software industry.
+
+# Project Highlights
+* Analysed 89,000+ developer survey responses.
+* Identified the most widely used programming languages.
+* Investigated AI adoption across different developer roles.
+* Applied data cleaning, aggregation, visualization, and exploratory data analysis techniques using Pandas and Matplotlib.
