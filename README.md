@@ -43,6 +43,7 @@ This project explores the following questions:
 
 
 <img width="1372" height="733" alt="Screenshot 2026-12-03 135439" src="https://github.com/user-attachments/assets/c0e368d4-936e-42b2-828d-637f398c5117" />
+
 # Key Findings
 - JavaScript emerged as the most widely used programming language among survey respondents.
 - HTML/CSS, SQL, and Python were also among the most commonly used technologies.
