@@ -35,11 +35,12 @@ This project explores the following questions:
 1. Which countries contributed the most survey responses?
 2. What are the most widely used programming languages?
 3. Which programming languages do developers want to work with in the future?
-4. Which technologies show the greatest developer interest?
-5. What are the most popular database technologies?
-6. How does professional experience relate to compensation?
-7. Which developer roles report the highest median compensation?
-8. How widely are AI tools being adopted by developers?
+4. How does professional experience relate to compensation?
+5. Which developer roles report the highest median compensation?
+6. How widely are AI tools being adopted by developers?
+7. Which programming languages are most used?
+8. How does experience affect compensation?
+9. How does AI adoption vary across developer groups?
 
 # Key Findings
 - JavaScript and Python remain among the most widely used languages.
