@@ -37,10 +37,9 @@ This project explores the following questions:
 3. Which programming languages do developers want to work with in the future?
 4. How does professional experience relate to compensation?
 5. Which developer roles report the highest median compensation?
-6. How widely are AI tools being adopted by developers?
-7. Which programming languages are most used?
-8. How does experience affect compensation?
-9. How does AI adoption vary across developer groups?
+6. Which programming languages are most used?
+7. How does experience affect compensation?
+8. How does AI adoption vary across developer groups?
 
 # Key Findings
 - JavaScript and Python remain among the most widely used languages.
